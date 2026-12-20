@@ -1,758 +1,714 @@
 [
-    {
-        "ProductType": "MacFamily20,1",
-        "ProductDescription": "Mac"
-    },
-    {
-        "ProductType": "RealityFamily22,1",
-        "ProductDescription": "Apple Vision"
-    },
-    {
-        "ProductType": "iPad12,1",
-        "ProductDescription": "iPad (9th generation)"
-    },
-    {
-        "ProductType": "iPad12,2",
-        "ProductDescription": "iPad (9th generation)"
-    },
-    {
-        "ProductType": "iPad13,1",
-        "ProductDescription": "iPad Air (4th generation)"
-    },
-    {
-        "ProductType": "iPad13,10",
-        "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
-    },
-    {
-        "ProductType": "iPad13,11",
-        "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
-    },
-    {
-        "ProductType": "iPad13,16",
-        "ProductDescription": "iPad Air (5th generation)"
-    },
-    {
-        "ProductType": "iPad13,17",
-        "ProductDescription": "iPad Air (5th generation)"
-    },
-    {
-        "ProductType": "iPad13,18",
-        "ProductDescription": "iPad (10th generation)"
-    },
-    {
-        "ProductType": "iPad13,19",
-        "ProductDescription": "iPad (10th generation)"
-    },
-    {
-        "ProductType": "iPad13,2",
-        "ProductDescription": "iPad Air (4th generation)"
-    },
-    {
-        "ProductType": "iPad13,4",
-        "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPad13,5",
-        "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPad13,6",
-        "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPad13,7",
-        "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPad13,8",
-        "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
-    },
-    {
-        "ProductType": "iPad13,9",
-        "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
-    },
-    {
-        "ProductType": "iPad14,1",
-        "ProductDescription": "iPad mini (6th generation)"
-    },
-    {
-        "ProductType": "iPad14,10",
-        "ProductDescription": "iPad Air 13-inch (M2)"
-    },
-    {
-        "ProductType": "iPad14,11",
-        "ProductDescription": "iPad Air 13-inch (M2)"
-    },
-    {
-        "ProductType": "iPad14,2",
-        "ProductDescription": "iPad mini (6th generation)"
-    },
-    {
-        "ProductType": "iPad14,3-A",
-        "ProductDescription": "iPad Pro (11-inch) (4th generation)"
-    },
-    {
-        "ProductType": "iPad14,3-B",
-        "ProductDescription": "iPad Pro (11-inch) (4th generation)"
-    },
-    {
-        "ProductType": "iPad14,4-A",
-        "ProductDescription": "iPad Pro (11-inch) (4th generation)"
-    },
-    {
-        "ProductType": "iPad14,4-B",
-        "ProductDescription": "iPad Pro (11-inch) (4th generation)"
-    },
-    {
-        "ProductType": "iPad14,5-A",
-        "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
-    },
-    {
-        "ProductType": "iPad14,5-B",
-        "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
-    },
-    {
-        "ProductType": "iPad14,6-A",
-        "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
-    },
-    {
-        "ProductType": "iPad14,6-B",
-        "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
-    },
-    {
-        "ProductType": "iPad14,8",
-        "ProductDescription": "iPad Air 11-inch (M2)"
-    },
-    {
-        "ProductType": "iPad14,9",
-        "ProductDescription": "iPad Air 11-inch (M2)"
-    },
-    {
-        "ProductType": "iPad15,3",
-        "ProductDescription": "iPad Air 11-inch (M3)"
-    },
-    {
-        "ProductType": "iPad15,4",
-        "ProductDescription": "iPad Air 11-inch (M3)"
-    },
-    {
-        "ProductType": "iPad15,5",
-        "ProductDescription": "iPad Air 13-inch (M3)"
-    },
-    {
-        "ProductType": "iPad15,6",
-        "ProductDescription": "iPad Air 13-inch (M3)"
-    },
-    {
-        "ProductType": "iPad15,7",
-        "ProductDescription": "iPad (A16)"
-    },
-    {
-        "ProductType": "iPad15,8",
-        "ProductDescription": "iPad (A16)"
-    },
-    {
-        "ProductType": "iPad16,1",
-        "ProductDescription": "iPad mini (A17 Pro)"
-    },
-    {
-        "ProductType": "iPad16,10",
-        "ProductDescription": "iPad Air 13-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,11",
-        "ProductDescription": "iPad Air 13-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,2",
-        "ProductDescription": "iPad mini (A17 Pro)"
-    },
-    {
-        "ProductType": "iPad16,3-A",
-        "ProductDescription": "iPad Pro 11-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,3-B",
-        "ProductDescription": "iPad Pro 11-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,4-A",
-        "ProductDescription": "iPad Pro 11-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,4-B",
-        "ProductDescription": "iPad Pro 11-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,5-A",
-        "ProductDescription": "iPad Pro 13-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,5-B",
-        "ProductDescription": "iPad Pro 13-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,6-A",
-        "ProductDescription": "iPad Pro 13-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,6-B",
-        "ProductDescription": "iPad Pro 13-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,8",
-        "ProductDescription": "iPad Air 11-inch (M4)"
-    },
-    {
-        "ProductType": "iPad16,9",
-        "ProductDescription": "iPad Air 11-inch (M4)"
-    },
-    {
-        "ProductType": "iPad17,1-A",
-        "ProductDescription": "iPad Pro 11-inch (M5)"
-    },
-    {
-        "ProductType": "iPad17,1-B",
-        "ProductDescription": "iPad Pro 11-inch (M5)"
-    },
-    {
-        "ProductType": "iPad17,2-A",
-        "ProductDescription": "iPad Pro 11-inch (M5)"
-    },
-    {
-        "ProductType": "iPad17,2-B",
-        "ProductDescription": "iPad Pro 11-inch (M5)"
-    },
-    {
-        "ProductType": "iPad17,3-A",
-        "ProductDescription": "iPad Pro 13-inch (M5)"
-    },
-    {
-        "ProductType": "iPad17,3-B",
-        "ProductDescription": "iPad Pro 13-inch (M5)"
-    },
-    {
-        "ProductType": "iPad17,4-A",
-        "ProductDescription": "iPad Pro 13-inch (M5)"
-    },
-    {
-        "ProductType": "iPad17,4-B",
-        "ProductDescription": "iPad Pro 13-inch (M5)"
-    },
-    {
-        "ProductType": "iPad19,1",
-        "ProductDescription": "iPad mini (A20 Pro)"
-    },
-    {
-        "ProductType": "iPad19,2",
-        "ProductDescription": "iPad mini (A20 Pro)"
-    },
-    {
-        "ProductType": "iPad8,10",
-        "ProductDescription": "iPad Pro (11-inch) (2nd generation)"
-    },
-    {
-        "ProductType": "iPad8,11",
-        "ProductDescription": "iPad Pro (12.9-inch) (4th generation)"
-    },
-    {
-        "ProductType": "iPad8,12",
-        "ProductDescription": "iPad Pro (12.9-inch) (4th generation)"
-    },
-    {
-        "ProductType": "iPad8,9",
-        "ProductDescription": "iPad Pro (11-inch) (2nd generation)"
-    },
-    {
-        "ProductType": "iPhone12,1",
-        "ProductDescription": "iPhone 11"
-    },
-    {
-        "ProductType": "iPhone12,3",
-        "ProductDescription": "iPhone 11 Pro"
-    },
-    {
-        "ProductType": "iPhone12,5",
-        "ProductDescription": "iPhone 11 Pro Max"
-    },
-    {
-        "ProductType": "iPhone12,8",
-        "ProductDescription": "iPhone SE (2nd generation)"
-    },
-    {
-        "ProductType": "iPhone13,1",
-        "ProductDescription": "iPhone 12 mini"
-    },
-    {
-        "ProductType": "iPhone13,2",
-        "ProductDescription": "iPhone 12"
-    },
-    {
-        "ProductType": "iPhone13,3",
-        "ProductDescription": "iPhone 12 Pro"
-    },
-    {
-        "ProductType": "iPhone13,4",
-        "ProductDescription": "iPhone 12 Pro Max"
-    },
-    {
-        "ProductType": "iPhone14,2",
-        "ProductDescription": "iPhone 13 Pro"
-    },
-    {
-        "ProductType": "iPhone14,3",
-        "ProductDescription": "iPhone 13 Pro Max"
-    },
-    {
-        "ProductType": "iPhone14,4",
-        "ProductDescription": "iPhone 13 mini"
-    },
-    {
-        "ProductType": "iPhone14,5",
-        "ProductDescription": "iPhone 13"
-    },
-    {
-        "ProductType": "iPhone14,6",
-        "ProductDescription": "iPhone SE (3rd generation)"
-    },
-    {
-        "ProductType": "iPhone14,7",
-        "ProductDescription": "iPhone 14"
-    },
-    {
-        "ProductType": "iPhone14,8",
-        "ProductDescription": "iPhone 14 Plus"
-    },
-    {
-        "ProductType": "iPhone15,2",
-        "ProductDescription": "iPhone 14 Pro"
-    },
-    {
-        "ProductType": "iPhone15,3",
-        "ProductDescription": "iPhone 14 Pro Max"
-    },
-    {
-        "ProductType": "iPhone15,4",
-        "ProductDescription": "iPhone 15"
-    },
-    {
-        "ProductType": "iPhone15,5",
-        "ProductDescription": "iPhone 15 Plus"
-    },
-    {
-        "ProductType": "iPhone16,1",
-        "ProductDescription": "iPhone 15 Pro"
-    },
-    {
-        "ProductType": "iPhone16,2",
-        "ProductDescription": "iPhone 15 Pro Max"
-    },
-    {
-        "ProductType": "iPhone17,1",
-        "ProductDescription": "iPhone 16 Pro"
-    },
-    {
-        "ProductType": "iPhone17,2",
-        "ProductDescription": "iPhone 16 Pro Max"
-    },
-    {
-        "ProductType": "iPhone17,3",
-        "ProductDescription": "iPhone 16"
-    },
-    {
-        "ProductType": "iPhone17,4",
-        "ProductDescription": "iPhone 16 Plus"
-    },
-    {
-        "ProductType": "iPhone17,5",
-        "ProductDescription": "iPhone 16e"
-    },
-    {
-        "ProductType": "iPhone18,1",
-        "ProductDescription": "iPhone 17 Pro"
-    },
-    {
-        "ProductType": "iPhone18,2",
-        "ProductDescription": "iPhone 17 Pro Max"
-    },
-    {
-        "ProductType": "iPhone18,3",
-        "ProductDescription": "iPhone 17"
-    },
-    {
-        "ProductType": "iPhone18,4",
-        "ProductDescription": "iPhone Air"
-    },
-    {
-        "ProductType": "iPhone18,5",
-        "ProductDescription": "iPhone 17e"
-    },
-    {
-        "ProductType": "iPhone19,2",
-        "ProductDescription": "iPhone 18 Pro"
-    },
-    {
-        "ProductType": "iPhone19,3",
-        "ProductDescription": "iPhone 18 Pro Max"
-    },
-    {
-        "ProductType": "iPhone19,4",
-        "ProductDescription": "iPhone Duo"
-    },
-    {
-        "ProductType": "iPhone19,7",
-        "ProductDescription": "iPhone 18 Pro Max"
-    },
-    {
-        "ProductType": "iPad11,1",
-        "ProductDescription": "iPad mini (5th generation)"
-    },
-    {
-        "ProductType": "iPad11,2",
-        "ProductDescription": "iPad mini (5th generation)"
-    },
-    {
-        "ProductType": "iPad11,3",
-        "ProductDescription": "iPad Air (3rd generation)"
-    },
-    {
-        "ProductType": "iPad11,4",
-        "ProductDescription": "iPad Air (3rd generation)"
-    },
-    {
-        "ProductType": "iPad11,6",
-        "ProductDescription": "iPad (8th generation)"
-    },
-    {
-        "ProductType": "iPad11,7",
-        "ProductDescription": "iPad (8th generation)"
-    },
-    {
-        "ProductType": "iPad2,1",
-        "ProductDescription": "iPad 2"
-    },
-    {
-        "ProductType": "iPad2,2",
-        "ProductDescription": "iPad 2"
-    },
-    {
-        "ProductType": "iPad2,3",
-        "ProductDescription": "iPad 2"
-    },
-    {
-        "ProductType": "iPad2,4",
-        "ProductDescription": "iPad 2"
-    },
-    {
-        "ProductType": "iPad2,5",
-        "ProductDescription": "iPad mini"
-    },
-    {
-        "ProductType": "iPad2,6",
-        "ProductDescription": "iPad mini"
-    },
-    {
-        "ProductType": "iPad2,7",
-        "ProductDescription": "iPad mini"
-    },
-    {
-        "ProductType": "iPad3,1",
-        "ProductDescription": "iPad (3rd generation)"
-    },
-    {
-        "ProductType": "iPad3,2",
-        "ProductDescription": "iPad (3rd generation)"
-    },
-    {
-        "ProductType": "iPad3,3",
-        "ProductDescription": "iPad (3rd generation)"
-    },
-    {
-        "ProductType": "iPad3,4",
-        "ProductDescription": "iPad (4th generation)"
-    },
-    {
-        "ProductType": "iPad3,5",
-        "ProductDescription": "iPad (4th generation)"
-    },
-    {
-        "ProductType": "iPad3,6",
-        "ProductDescription": "iPad (4th generation)"
-    },
-    {
-        "ProductType": "iPad4,1",
-        "ProductDescription": "iPad Air"
-    },
-    {
-        "ProductType": "iPad4,2",
-        "ProductDescription": "iPad Air"
-    },
-    {
-        "ProductType": "iPad4,3",
-        "ProductDescription": "iPad Air"
-    },
-    {
-        "ProductType": "iPad4,4",
-        "ProductDescription": "iPad mini 2"
-    },
-    {
-        "ProductType": "iPad4,5",
-        "ProductDescription": "iPad mini 2"
-    },
-    {
-        "ProductType": "iPad4,6",
-        "ProductDescription": "iPad mini 2"
-    },
-    {
-        "ProductType": "iPad4,7",
-        "ProductDescription": "iPad mini 3"
-    },
-    {
-        "ProductType": "iPad4,8",
-        "ProductDescription": "iPad mini 3"
-    },
-    {
-        "ProductType": "iPad4,9",
-        "ProductDescription": "iPad mini 3"
-    },
-    {
-        "ProductType": "iPad5,1",
-        "ProductDescription": "iPad mini 4"
-    },
-    {
-        "ProductType": "iPad5,2",
-        "ProductDescription": "iPad mini 4"
-    },
-    {
-        "ProductType": "iPad5,3",
-        "ProductDescription": "iPad Air 2"
-    },
-    {
-        "ProductType": "iPad5,4",
-        "ProductDescription": "iPad Air 2"
-    },
-    {
-        "ProductType": "iPad6,11",
-        "ProductDescription": "iPad (5th generation)"
-    },
-    {
-        "ProductType": "iPad6,11",
-        "ProductDescription": "iPad (5th generation)"
-    },
-    {
-        "ProductType": "iPad6,12",
-        "ProductDescription": "iPad (5th generation)"
-    },
-    {
-        "ProductType": "iPad6,12",
-        "ProductDescription": "iPad (5th generation)"
-    },
-    {
-        "ProductType": "iPad6,3",
-        "ProductDescription": "iPad Pro (9.7-inch)"
-    },
-    {
-        "ProductType": "iPad6,4",
-        "ProductDescription": "iPad Pro (9.7-inch)"
-    },
-    {
-        "ProductType": "iPad6,7",
-        "ProductDescription": "iPad Pro (12.9-inch)"
-    },
-    {
-        "ProductType": "iPad6,8",
-        "ProductDescription": "iPad Pro (12.9-inch)"
-    },
-    {
-        "ProductType": "iPad7,1",
-        "ProductDescription": "iPad Pro (12.9-inch) (2nd generation)"
-    },
-    {
-        "ProductType": "iPad7,11",
-        "ProductDescription": "iPad (7th generation)"
-    },
-    {
-        "ProductType": "iPad7,12",
-        "ProductDescription": "iPad (7th generation)"
-    },
-    {
-        "ProductType": "iPad7,2",
-        "ProductDescription": "iPad Pro (12.9-inch) (2nd generation)"
-    },
-    {
-        "ProductType": "iPad7,3",
-        "ProductDescription": "iPad Pro (10.5-inch)"
-    },
-    {
-        "ProductType": "iPad7,4",
-        "ProductDescription": "iPad Pro (10.5-inch)"
-    },
-    {
-        "ProductType": "iPad7,5",
-        "ProductDescription": "iPad (6th generation)"
-    },
-    {
-        "ProductType": "iPad7,6",
-        "ProductDescription": "iPad (6th generation)"
-    },
-    {
-        "ProductType": "iPad8,1",
-        "ProductDescription": "iPad Pro (11-inch)"
-    },
-    {
-        "ProductType": "iPad8,2",
-        "ProductDescription": "iPad Pro (11-inch)"
-    },
-    {
-        "ProductType": "iPad8,3",
-        "ProductDescription": "iPad Pro (11-inch)"
-    },
-    {
-        "ProductType": "iPad8,4",
-        "ProductDescription": "iPad Pro (11-inch)"
-    },
-    {
-        "ProductType": "iPad8,5",
-        "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPad8,6",
-        "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPad8,7",
-        "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPad8,8",
-        "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
-    },
-    {
-        "ProductType": "iPhone10,1",
-        "ProductDescription": "iPhone 8"
-    },
-    {
-        "ProductType": "iPhone10,2",
-        "ProductDescription": "iPhone 8 Plus"
-    },
-    {
-        "ProductType": "iPhone10,3",
-        "ProductDescription": "iPhone X"
-    },
-    {
-        "ProductType": "iPhone10,4",
-        "ProductDescription": "iPhone 8"
-    },
-    {
-        "ProductType": "iPhone10,5",
-        "ProductDescription": "iPhone 8 Plus"
-    },
-    {
-        "ProductType": "iPhone10,6",
-        "ProductDescription": "iPhone X"
-    },
-    {
-        "ProductType": "iPhone11,2",
-        "ProductDescription": "iPhone XS"
-    },
-    {
-        "ProductType": "iPhone11,4",
-        "ProductDescription": "iPhone XS Max"
-    },
-    {
-        "ProductType": "iPhone11,6",
-        "ProductDescription": "iPhone XS Max"
-    },
-    {
-        "ProductType": "iPhone11,8",
-        "ProductDescription": "iPhone XR"
-    },
-    {
-        "ProductType": "iPhone4,1",
-        "ProductDescription": "iPhone 4S"
-    },
-    {
-        "ProductType": "iPhone5,1",
-        "ProductDescription": "iPhone 5"
-    },
-    {
-        "ProductType": "iPhone5,2",
-        "ProductDescription": "iPhone 5"
-    },
-    {
-        "ProductType": "iPhone5,3",
-        "ProductDescription": "iPhone 5c"
-    },
-    {
-        "ProductType": "iPhone5,4",
-        "ProductDescription": "iPhone 5c"
-    },
-    {
-        "ProductType": "iPhone6,1",
-        "ProductDescription": "iPhone 5s"
-    },
-    {
-        "ProductType": "iPhone6,2",
-        "ProductDescription": "iPhone 5s"
-    },
-    {
-        "ProductType": "iPhone7,1",
-        "ProductDescription": "iPhone 6 Plus"
-    },
-    {
-        "ProductType": "iPhone7,2",
-        "ProductDescription": "iPhone 6"
-    },
-    {
-        "ProductType": "iPhone8,1",
-        "ProductDescription": "iPhone 6s"
-    },
-    {
-        "ProductType": "iPhone8,1",
-        "ProductDescription": "iPhone 6s"
-    },
-    {
-        "ProductType": "iPhone8,2",
-        "ProductDescription": "iPhone 6s Plus"
-    },
-    {
-        "ProductType": "iPhone8,2",
-        "ProductDescription": "iPhone 6s Plus"
-    },
-    {
-        "ProductType": "iPhone8,4",
-        "ProductDescription": "iPhone SE (1st generation)"
-    },
-    {
-        "ProductType": "iPhone8,4",
-        "ProductDescription": "iPhone SE (1st generation)"
-    },
-    {
-        "ProductType": "iPhone9,1",
-        "ProductDescription": "iPhone 7"
-    },
-    {
-        "ProductType": "iPhone9,2",
-        "ProductDescription": "iPhone 7 Plus"
-    },
-    {
-        "ProductType": "iPhone9,3",
-        "ProductDescription": "iPhone 7"
-    },
-    {
-        "ProductType": "iPhone9,4",
-        "ProductDescription": "iPhone 7 Plus"
-    },
-    {
-        "ProductType": "iPod5,1",
-        "ProductDescription": "iPod touch"
-    },
-    {
-        "ProductType": "iPod7,1",
-        "ProductDescription": "iPod touch (6th generation)"
-    },
-    {
-        "ProductType": "iPod9,1",
-        "ProductDescription": "iPod touch (7th generation)"
-    }
+  {
+    "ProductType": "MacFamily20,1",
+    "ProductDescription": "Mac"
+  },
+  {
+    "ProductType": "RealityFamily22,1",
+    "ProductDescription": "Apple Vision"
+  },
+  {
+    "ProductType": "iPad11,1",
+    "ProductDescription": "iPad mini (5th generation)"
+  },
+  {
+    "ProductType": "iPad11,2",
+    "ProductDescription": "iPad mini (5th generation)"
+  },
+  {
+    "ProductType": "iPad11,3",
+    "ProductDescription": "iPad Air (3rd generation)"
+  },
+  {
+    "ProductType": "iPad11,4",
+    "ProductDescription": "iPad Air (3rd generation)"
+  },
+  {
+    "ProductType": "iPad11,6",
+    "ProductDescription": "iPad (8th generation)"
+  },
+  {
+    "ProductType": "iPad11,7",
+    "ProductDescription": "iPad (8th generation)"
+  },
+  {
+    "ProductType": "iPad12,1",
+    "ProductDescription": "iPad (9th generation)"
+  },
+  {
+    "ProductType": "iPad12,2",
+    "ProductDescription": "iPad (9th generation)"
+  },
+  {
+    "ProductType": "iPad13,1",
+    "ProductDescription": "iPad Air (4th generation)"
+  },
+  {
+    "ProductType": "iPad13,10",
+    "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
+  },
+  {
+    "ProductType": "iPad13,11",
+    "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
+  },
+  {
+    "ProductType": "iPad13,16",
+    "ProductDescription": "iPad Air (5th generation)"
+  },
+  {
+    "ProductType": "iPad13,17",
+    "ProductDescription": "iPad Air (5th generation)"
+  },
+  {
+    "ProductType": "iPad13,18",
+    "ProductDescription": "iPad (10th generation)"
+  },
+  {
+    "ProductType": "iPad13,19",
+    "ProductDescription": "iPad (10th generation)"
+  },
+  {
+    "ProductType": "iPad13,2",
+    "ProductDescription": "iPad Air (4th generation)"
+  },
+  {
+    "ProductType": "iPad13,4",
+    "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad13,5",
+    "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad13,6",
+    "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad13,7",
+    "ProductDescription": "iPad Pro (11-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad13,8",
+    "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
+  },
+  {
+    "ProductType": "iPad13,9",
+    "ProductDescription": "iPad Pro (12.9-inch) (5th generation)"
+  },
+  {
+    "ProductType": "iPad14,1",
+    "ProductDescription": "iPad mini (6th generation)"
+  },
+  {
+    "ProductType": "iPad14,10",
+    "ProductDescription": "iPad Air 13-inch (M2)"
+  },
+  {
+    "ProductType": "iPad14,11",
+    "ProductDescription": "iPad Air 13-inch (M2)"
+  },
+  {
+    "ProductType": "iPad14,2",
+    "ProductDescription": "iPad mini (6th generation)"
+  },
+  {
+    "ProductType": "iPad14,3-A",
+    "ProductDescription": "iPad Pro (11-inch) (4th generation)"
+  },
+  {
+    "ProductType": "iPad14,3-B",
+    "ProductDescription": "iPad Pro (11-inch) (4th generation)"
+  },
+  {
+    "ProductType": "iPad14,4-A",
+    "ProductDescription": "iPad Pro (11-inch) (4th generation)"
+  },
+  {
+    "ProductType": "iPad14,4-B",
+    "ProductDescription": "iPad Pro (11-inch) (4th generation)"
+  },
+  {
+    "ProductType": "iPad14,5-A",
+    "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
+  },
+  {
+    "ProductType": "iPad14,5-B",
+    "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
+  },
+  {
+    "ProductType": "iPad14,6-A",
+    "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
+  },
+  {
+    "ProductType": "iPad14,6-B",
+    "ProductDescription": "iPad Pro (12.9-inch) (6th generation)"
+  },
+  {
+    "ProductType": "iPad14,8",
+    "ProductDescription": "iPad Air 11-inch (M2)"
+  },
+  {
+    "ProductType": "iPad14,9",
+    "ProductDescription": "iPad Air 11-inch (M2)"
+  },
+  {
+    "ProductType": "iPad15,3",
+    "ProductDescription": "iPad Air 11-inch (M3)"
+  },
+  {
+    "ProductType": "iPad15,4",
+    "ProductDescription": "iPad Air 11-inch (M3)"
+  },
+  {
+    "ProductType": "iPad15,5",
+    "ProductDescription": "iPad Air 13-inch (M3)"
+  },
+  {
+    "ProductType": "iPad15,6",
+    "ProductDescription": "iPad Air 13-inch (M3)"
+  },
+  {
+    "ProductType": "iPad15,7",
+    "ProductDescription": "iPad (A16)"
+  },
+  {
+    "ProductType": "iPad15,8",
+    "ProductDescription": "iPad (A16)"
+  },
+  {
+    "ProductType": "iPad16,1",
+    "ProductDescription": "iPad mini (A17 Pro)"
+  },
+  {
+    "ProductType": "iPad16,10",
+    "ProductDescription": "iPad Air 13-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,11",
+    "ProductDescription": "iPad Air 13-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,2",
+    "ProductDescription": "iPad mini (A17 Pro)"
+  },
+  {
+    "ProductType": "iPad16,3-A",
+    "ProductDescription": "iPad Pro 11-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,3-B",
+    "ProductDescription": "iPad Pro 11-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,4-A",
+    "ProductDescription": "iPad Pro 11-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,4-B",
+    "ProductDescription": "iPad Pro 11-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,5-A",
+    "ProductDescription": "iPad Pro 13-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,5-B",
+    "ProductDescription": "iPad Pro 13-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,6-A",
+    "ProductDescription": "iPad Pro 13-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,6-B",
+    "ProductDescription": "iPad Pro 13-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,8",
+    "ProductDescription": "iPad Air 11-inch (M4)"
+  },
+  {
+    "ProductType": "iPad16,9",
+    "ProductDescription": "iPad Air 11-inch (M4)"
+  },
+  {
+    "ProductType": "iPad17,1-A",
+    "ProductDescription": "iPad Pro 11-inch (M5)"
+  },
+  {
+    "ProductType": "iPad17,1-B",
+    "ProductDescription": "iPad Pro 11-inch (M5)"
+  },
+  {
+    "ProductType": "iPad17,2-A",
+    "ProductDescription": "iPad Pro 11-inch (M5)"
+  },
+  {
+    "ProductType": "iPad17,2-B",
+    "ProductDescription": "iPad Pro 11-inch (M5)"
+  },
+  {
+    "ProductType": "iPad17,3-A",
+    "ProductDescription": "iPad Pro 13-inch (M5)"
+  },
+  {
+    "ProductType": "iPad17,3-B",
+    "ProductDescription": "iPad Pro 13-inch (M5)"
+  },
+  {
+    "ProductType": "iPad17,4-A",
+    "ProductDescription": "iPad Pro 13-inch (M5)"
+  },
+  {
+    "ProductType": "iPad17,4-B",
+    "ProductDescription": "iPad Pro 13-inch (M5)"
+  },
+  {
+    "ProductType": "iPad2,1",
+    "ProductDescription": "iPad 2"
+  },
+  {
+    "ProductType": "iPad2,2",
+    "ProductDescription": "iPad 2"
+  },
+  {
+    "ProductType": "iPad2,3",
+    "ProductDescription": "iPad 2"
+  },
+  {
+    "ProductType": "iPad2,4",
+    "ProductDescription": "iPad 2"
+  },
+  {
+    "ProductType": "iPad2,5",
+    "ProductDescription": "iPad mini"
+  },
+  {
+    "ProductType": "iPad2,6",
+    "ProductDescription": "iPad mini"
+  },
+  {
+    "ProductType": "iPad2,7",
+    "ProductDescription": "iPad mini"
+  },
+  {
+    "ProductType": "iPad3,1",
+    "ProductDescription": "iPad (3rd generation)"
+  },
+  {
+    "ProductType": "iPad3,2",
+    "ProductDescription": "iPad (3rd generation)"
+  },
+  {
+    "ProductType": "iPad3,3",
+    "ProductDescription": "iPad (3rd generation)"
+  },
+  {
+    "ProductType": "iPad3,4",
+    "ProductDescription": "iPad (4th generation)"
+  },
+  {
+    "ProductType": "iPad3,5",
+    "ProductDescription": "iPad (4th generation)"
+  },
+  {
+    "ProductType": "iPad3,6",
+    "ProductDescription": "iPad (4th generation)"
+  },
+  {
+    "ProductType": "iPad4,1",
+    "ProductDescription": "iPad Air"
+  },
+  {
+    "ProductType": "iPad4,2",
+    "ProductDescription": "iPad Air"
+  },
+  {
+    "ProductType": "iPad4,3",
+    "ProductDescription": "iPad Air"
+  },
+  {
+    "ProductType": "iPad4,4",
+    "ProductDescription": "iPad mini 2"
+  },
+  {
+    "ProductType": "iPad4,5",
+    "ProductDescription": "iPad mini 2"
+  },
+  {
+    "ProductType": "iPad4,6",
+    "ProductDescription": "iPad mini 2"
+  },
+  {
+    "ProductType": "iPad4,7",
+    "ProductDescription": "iPad mini 3"
+  },
+  {
+    "ProductType": "iPad4,8",
+    "ProductDescription": "iPad mini 3"
+  },
+  {
+    "ProductType": "iPad4,9",
+    "ProductDescription": "iPad mini 3"
+  },
+  {
+    "ProductType": "iPad5,1",
+    "ProductDescription": "iPad mini 4"
+  },
+  {
+    "ProductType": "iPad5,2",
+    "ProductDescription": "iPad mini 4"
+  },
+  {
+    "ProductType": "iPad5,3",
+    "ProductDescription": "iPad Air 2"
+  },
+  {
+    "ProductType": "iPad5,4",
+    "ProductDescription": "iPad Air 2"
+  },
+  {
+    "ProductType": "iPad6,11",
+    "ProductDescription": "iPad (5th generation)"
+  },
+  {
+    "ProductType": "iPad6,12",
+    "ProductDescription": "iPad (5th generation)"
+  },
+  {
+    "ProductType": "iPad6,3",
+    "ProductDescription": "iPad Pro (9.7-inch)"
+  },
+  {
+    "ProductType": "iPad6,4",
+    "ProductDescription": "iPad Pro (9.7-inch)"
+  },
+  {
+    "ProductType": "iPad6,7",
+    "ProductDescription": "iPad Pro (12.9-inch)"
+  },
+  {
+    "ProductType": "iPad6,8",
+    "ProductDescription": "iPad Pro (12.9-inch)"
+  },
+  {
+    "ProductType": "iPad7,1",
+    "ProductDescription": "iPad Pro (12.9-inch) (2nd generation)"
+  },
+  {
+    "ProductType": "iPad7,11",
+    "ProductDescription": "iPad (7th generation)"
+  },
+  {
+    "ProductType": "iPad7,12",
+    "ProductDescription": "iPad (7th generation)"
+  },
+  {
+    "ProductType": "iPad7,2",
+    "ProductDescription": "iPad Pro (12.9-inch) (2nd generation)"
+  },
+  {
+    "ProductType": "iPad7,3",
+    "ProductDescription": "iPad Pro (10.5-inch)"
+  },
+  {
+    "ProductType": "iPad7,4",
+    "ProductDescription": "iPad Pro (10.5-inch)"
+  },
+  {
+    "ProductType": "iPad7,5",
+    "ProductDescription": "iPad (6th generation)"
+  },
+  {
+    "ProductType": "iPad7,6",
+    "ProductDescription": "iPad (6th generation)"
+  },
+  {
+    "ProductType": "iPad8,1",
+    "ProductDescription": "iPad Pro (11-inch)"
+  },
+  {
+    "ProductType": "iPad8,10",
+    "ProductDescription": "iPad Pro (11-inch) (2nd generation)"
+  },
+  {
+    "ProductType": "iPad8,11",
+    "ProductDescription": "iPad Pro (12.9-inch) (4th generation)"
+  },
+  {
+    "ProductType": "iPad8,12",
+    "ProductDescription": "iPad Pro (12.9-inch) (4th generation)"
+  },
+  {
+    "ProductType": "iPad8,2",
+    "ProductDescription": "iPad Pro (11-inch)"
+  },
+  {
+    "ProductType": "iPad8,3",
+    "ProductDescription": "iPad Pro (11-inch)"
+  },
+  {
+    "ProductType": "iPad8,4",
+    "ProductDescription": "iPad Pro (11-inch)"
+  },
+  {
+    "ProductType": "iPad8,5",
+    "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad8,6",
+    "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad8,7",
+    "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad8,8",
+    "ProductDescription": "iPad Pro (12.9-inch) (3rd generation)"
+  },
+  {
+    "ProductType": "iPad8,9",
+    "ProductDescription": "iPad Pro (11-inch) (2nd generation)"
+  },
+  {
+    "ProductType": "iPhone10,1",
+    "ProductDescription": "iPhone 8"
+  },
+  {
+    "ProductType": "iPhone10,2",
+    "ProductDescription": "iPhone 8 Plus"
+  },
+  {
+    "ProductType": "iPhone10,3",
+    "ProductDescription": "iPhone X"
+  },
+  {
+    "ProductType": "iPhone10,4",
+    "ProductDescription": "iPhone 8"
+  },
+  {
+    "ProductType": "iPhone10,5",
+    "ProductDescription": "iPhone 8 Plus"
+  },
+  {
+    "ProductType": "iPhone10,6",
+    "ProductDescription": "iPhone X"
+  },
+  {
+    "ProductType": "iPhone11,2",
+    "ProductDescription": "iPhone XS"
+  },
+  {
+    "ProductType": "iPhone11,4",
+    "ProductDescription": "iPhone XS Max"
+  },
+  {
+    "ProductType": "iPhone11,6",
+    "ProductDescription": "iPhone XS Max"
+  },
+  {
+    "ProductType": "iPhone11,8",
+    "ProductDescription": "iPhone XR"
+  },
+  {
+    "ProductType": "iPhone12,1",
+    "ProductDescription": "iPhone 11"
+  },
+  {
+    "ProductType": "iPhone12,3",
+    "ProductDescription": "iPhone 11 Pro"
+  },
+  {
+    "ProductType": "iPhone12,5",
+    "ProductDescription": "iPhone 11 Pro Max"
+  },
+  {
+    "ProductType": "iPhone12,8",
+    "ProductDescription": "iPhone SE (2nd generation)"
+  },
+  {
+    "ProductType": "iPhone13,1",
+    "ProductDescription": "iPhone 12 mini"
+  },
+  {
+    "ProductType": "iPhone13,2",
+    "ProductDescription": "iPhone 12"
+  },
+  {
+    "ProductType": "iPhone13,3",
+    "ProductDescription": "iPhone 12 Pro"
+  },
+  {
+    "ProductType": "iPhone13,4",
+    "ProductDescription": "iPhone 12 Pro Max"
+  },
+  {
+    "ProductType": "iPhone14,2",
+    "ProductDescription": "iPhone 13 Pro"
+  },
+  {
+    "ProductType": "iPhone14,3",
+    "ProductDescription": "iPhone 13 Pro Max"
+  },
+  {
+    "ProductType": "iPhone14,4",
+    "ProductDescription": "iPhone 13 mini"
+  },
+  {
+    "ProductType": "iPhone14,5",
+    "ProductDescription": "iPhone 13"
+  },
+  {
+    "ProductType": "iPhone14,6",
+    "ProductDescription": "iPhone SE (3rd generation)"
+  },
+  {
+    "ProductType": "iPhone14,7",
+    "ProductDescription": "iPhone 14"
+  },
+  {
+    "ProductType": "iPhone14,8",
+    "ProductDescription": "iPhone 14 Plus"
+  },
+  {
+    "ProductType": "iPhone15,2",
+    "ProductDescription": "iPhone 14 Pro"
+  },
+  {
+    "ProductType": "iPhone15,3",
+    "ProductDescription": "iPhone 14 Pro Max"
+  },
+  {
+    "ProductType": "iPhone15,4",
+    "ProductDescription": "iPhone 15"
+  },
+  {
+    "ProductType": "iPhone15,5",
+    "ProductDescription": "iPhone 15 Plus"
+  },
+  {
+    "ProductType": "iPhone16,1",
+    "ProductDescription": "iPhone 15 Pro"
+  },
+  {
+    "ProductType": "iPhone16,2",
+    "ProductDescription": "iPhone 15 Pro Max"
+  },
+  {
+    "ProductType": "iPhone17,1",
+    "ProductDescription": "iPhone 16 Pro"
+  },
+  {
+    "ProductType": "iPhone17,2",
+    "ProductDescription": "iPhone 16 Pro Max"
+  },
+  {
+    "ProductType": "iPhone17,3",
+    "ProductDescription": "iPhone 16"
+  },
+  {
+    "ProductType": "iPhone17,4",
+    "ProductDescription": "iPhone 16 Plus"
+  },
+  {
+    "ProductType": "iPhone17,5",
+    "ProductDescription": "iPhone 16e"
+  },
+  {
+    "ProductType": "iPhone18,1",
+    "ProductDescription": "iPhone 17 Pro"
+  },
+  {
+    "ProductType": "iPhone18,2",
+    "ProductDescription": "iPhone 17 Pro Max"
+  },
+  {
+    "ProductType": "iPhone18,3",
+    "ProductDescription": "iPhone 17"
+  },
+  {
+    "ProductType": "iPhone18,4",
+    "ProductDescription": "iPhone Air"
+  },
+  {
+    "ProductType": "iPhone18,5",
+    "ProductDescription": "iPhone 17e"
+  },
+  {
+    "ProductType": "iPhone4,1",
+    "ProductDescription": "iPhone 4S"
+  },
+  {
+    "ProductType": "iPhone5,1",
+    "ProductDescription": "iPhone 5"
+  },
+  {
+    "ProductType": "iPhone5,2",
+    "ProductDescription": "iPhone 5"
+  },
+  {
+    "ProductType": "iPhone5,3",
+    "ProductDescription": "iPhone 5c"
+  },
+  {
+    "ProductType": "iPhone5,4",
+    "ProductDescription": "iPhone 5c"
+  },
+  {
+    "ProductType": "iPhone6,1",
+    "ProductDescription": "iPhone 5s"
+  },
+  {
+    "ProductType": "iPhone6,2",
+    "ProductDescription": "iPhone 5s"
+  },
+  {
+    "ProductType": "iPhone7,1",
+    "ProductDescription": "iPhone 6 Plus"
+  },
+  {
+    "ProductType": "iPhone7,2",
+    "ProductDescription": "iPhone 6"
+  },
+  {
+    "ProductType": "iPhone8,1",
+    "ProductDescription": "iPhone 6s"
+  },
+  {
+    "ProductType": "iPhone8,2",
+    "ProductDescription": "iPhone 6s Plus"
+  },
+  {
+    "ProductType": "iPhone8,4",
+    "ProductDescription": "iPhone SE (1st generation)"
+  },
+  {
+    "ProductType": "iPhone9,1",
+    "ProductDescription": "iPhone 7"
+  },
+  {
+    "ProductType": "iPhone9,2",
+    "ProductDescription": "iPhone 7 Plus"
+  },
+  {
+    "ProductType": "iPhone9,3",
+    "ProductDescription": "iPhone 7"
+  },
+  {
+    "ProductType": "iPhone9,4",
+    "ProductDescription": "iPhone 7 Plus"
+  },
+  {
+    "ProductType": "iPod5,1",
+    "ProductDescription": "iPod touch"
+  },
+  {
+    "ProductType": "iPod7,1",
+    "ProductDescription": "iPod touch (6th generation)"
+  },
+  {
+    "ProductType": "iPod9,1",
+    "ProductDescription": "iPod touch (7th generation)"
+  }
 ]
