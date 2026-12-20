@@ -25,22 +25,16 @@ jobs:
           DB="/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/standalone/device_traits.db"
           test -f "$DB"
 
-          SQL_QUERY="$(sqlite3 "$DB" "
-            SELECT 'SELECT DISTINCT ' ||
-                   group_concat(CASE WHEN name = 'ProductType' THEN 'ProductType' END) || ', ' ||
-                   group_concat(CASE WHEN name = 'ProductDescription' THEN 'ProductDescription' END) ||
-                   ' FROM ' || tbl_name ||
-                   ' WHERE ProductType IS NOT NULL AND ProductType != \"\"' ||
-                   ' ORDER BY ProductType, ProductDescription;'
-            FROM pragma_table_list
-            WHERE name IN ('ProductType', 'ProductDescription')
-            GROUP BY tbl_name
-            HAVING count(DISTINCT name) = 2
-            LIMIT 1;
-          ")"
-
-          test -n "$SQL_QUERY"
-          sqlite3 -json "$DB" "$SQL_QUERY" > ios_devices.raw.json
+          if ! sqlite3 -json "$DB" "
+            SELECT DISTINCT ProductType, ProductDescription
+            FROM Devices
+            WHERE ProductType IS NOT NULL AND ProductType != ''
+            ORDER BY ProductType, ProductDescription;
+          " > ios_devices.raw.json; then
+            echo "Query Devices gagal, cek daftar tabel:" >&2
+            sqlite3 "$DB" ".tables" >&2 || true
+            exit 1
+          fi
 
           jq 'unique_by([.ProductType, .ProductDescription])' ios_devices.raw.json > ios_devices.json
           jq empty ios_devices.json
