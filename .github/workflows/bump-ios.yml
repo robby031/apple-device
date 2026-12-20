@@ -1,0 +1,79 @@
+name: Bump iOS Devices
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bump-ios:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Export
+        run: |
+          set -euo pipefail
+
+          DB="/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/standalone/device_traits.db"
+          test -f "$DB"
+
+          SQL_QUERY="$(sqlite3 "$DB" "
+            SELECT 'SELECT DISTINCT ' ||
+                   group_concat(CASE WHEN name = 'ProductType' THEN 'ProductType' END) || ', ' ||
+                   group_concat(CASE WHEN name = 'ProductDescription' THEN 'ProductDescription' END) ||
+                   ' FROM ' || tbl_name ||
+                   ' WHERE ProductType IS NOT NULL AND ProductType != \"\"' ||
+                   ' ORDER BY ProductType, ProductDescription;'
+            FROM pragma_table_list
+            WHERE name IN ('ProductType', 'ProductDescription')
+            GROUP BY tbl_name
+            HAVING count(DISTINCT name) = 2
+            LIMIT 1;
+          ")"
+
+          test -n "$SQL_QUERY"
+          sqlite3 -json "$DB" "$SQL_QUERY" > ios_devices.raw.json
+
+          jq 'unique_by([.ProductType, .ProductDescription])' ios_devices.raw.json > ios_devices.json
+          jq empty ios_devices.json
+          test -s ios_devices.json
+
+          echo "Total devices: $(jq 'length' ios_devices.json)"
+
+      - name: Push ios_devices.json
+        env:
+          TARGET_BRANCH: data
+        run: |
+          set -euo pipefail
+
+          WORKTREE_DIR="$(mktemp -d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch origin "${TARGET_BRANCH}" 2>/dev/null || true
+          if git show-ref --verify --quiet "refs/remotes/origin/${TARGET_BRANCH}"; then
+            git worktree add -B "${TARGET_BRANCH}" "${WORKTREE_DIR}" "origin/${TARGET_BRANCH}"
+          else
+            git worktree add --orphan -b "${TARGET_BRANCH}" "${WORKTREE_DIR}"
+          fi
+
+          mkdir -p "${WORKTREE_DIR}/ios"
+          cp ios_devices.json "${WORKTREE_DIR}/ios/ios_devices.json"
+          cd "${WORKTREE_DIR}"
+
+          git add ios/ios_devices.json
+          if git diff --cached --quiet; then
+            echo "No changes ios/ios_devices.json, skip commit."
+            exit 0
+          fi
+
+          git commit -m "chore(ios): update ios/ios_devices.json ($(date -u +'%Y-%m-%d'))"
+          git push -u origin "${TARGET_BRANCH}"
